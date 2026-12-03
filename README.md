@@ -33,3 +33,7 @@ Rather than relying solely on prompt instructions, **GuardRailRefund** enforces 
 │  • Enforces `0 < refund_amount <= $50.00` cap            │
 │  • Rejects split-transaction & manager-override bypasses │
 └──────────────────────────────────────────────────────────┘
+
+
+## Live Adversarial Stress Test Output
+![GuardRailRefund Terminal Output](demo-output.png)
